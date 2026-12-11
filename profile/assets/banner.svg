@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="信息技术探索者社 ITES">
+  <defs>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="3.2" fill="#111111"/>
+    </pattern>
+  </defs>
+
+  <!-- 纸底 -->
+  <rect width="1200" height="260" fill="#F5F1E6"/>
+
+  <!-- 硬阴影几何块 -->
+  <rect x="26" y="26" width="1148" height="208" fill="none" stroke="#111111" stroke-width="7"/>
+
+  <!-- 左下黄色圆 -->
+  <circle cx="120" cy="196" r="46" fill="#F4C542" stroke="#111111" stroke-width="7"/>
+  <!-- 圆内红色弧 -->
+  <path d="M120 150 A46 46 0 0 1 166 196 L120 196 Z" fill="#E0432C" stroke="#111111" stroke-width="7"/>
+
+  <!-- 右上圆点阵 -->
+  <rect x="1010" y="44" width="130" height="86" fill="url(#dots)" opacity="0.85"/>
+
+  <!-- 蓝色折线 -->
+  <path d="M300 214 L330 186 L360 214 L390 186 L420 214 L450 186 L480 214"
+        fill="none" stroke="#1F6FEB" stroke-width="8" stroke-linecap="square"/>
+
+  <!-- 红色三角 -->
+  <path d="M948 196 L1000 116 L1052 196 Z" fill="#E0432C" stroke="#111111" stroke-width="7" stroke-linejoin="miter"/>
+
+  <!-- 黑色十字 -->
+  <path d="M900 58 h44 M922 36 v44" stroke="#111111" stroke-width="9" stroke-linecap="square"/>
+
+  <!-- 主标题：ITES -->
+  <text x="200" y="140" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="104" font-weight="900" letter-spacing="6" fill="#111111">ITES</text>
+  <!-- 副标题 -->
+  <text x="202" y="176" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="26" font-weight="700" letter-spacing="8" fill="#111111">INFORMATION TECHNOLOGY</text>
+  <text x="202" y="204" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="26" font-weight="700" letter-spacing="8" fill="#111111">EXPLORERS&#39; SOCIETY</text>
+
+  <!-- 右下标尺刻度 -->
+  <g stroke="#111111" stroke-width="4">
+    <path d="M700 196 v-18 M760 196 v-30 M820 196 v-18 M880 196 v-30"/>
+  </g>
+
+  <!-- EST -->
+  <text x="700" y="150" font-family="Helvetica Neue, Helvetica, Arial, sans-serif"
+        font-size="22" font-weight="700" letter-spacing="4" fill="#111111">EST. 2023</text>
+</svg>
